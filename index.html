@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Busqueda del Tesoro - Sky</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="inicio">
+<div class="scene-decor" id="scene-decor" aria-hidden="true"></div>
+<button type="button" id="sound-toggle" class="sound-toggle" aria-pressed="false">Silenciar</button>
+<main class="app">
+
+  <section id="stage-inicio" class="stage is-active" data-theme="inicio">
+    <div class="card">
+      <p class="eyebrow">Bienvenida</p>
+      <h1>Un cielo por recorrer</h1>
+      <p class="lead">Antes de continuar, necesito confirmar que eres tu.</p>
+      <form id="form-inicio" class="stage-form" novalidate>
+        <label for="input-usuario">Usuario</label>
+        <input id="input-usuario" name="usuario" type="text" autocomplete="off" required>
+        <label for="input-clave">Clave</label>
+        <input id="input-clave" name="clave" type="text" autocomplete="off" required>
+        <button type="submit">Entrar</button>
+        <p class="error" role="alert" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="stage-isla" class="stage" data-theme="isla" hidden>
+    <div class="card">
+      <p class="eyebrow">Isla del Amanecer</p>
+      <h2>Donde el cielo se enciende</h2>
+      <img class="stage-media" src="assets/Imagenes/Isla.jpeg" alt="Neon Rainbow Bridge de noche">
+      <p class="pista">Entre los primeros cielos hay un lugar donde los colores parecen quedarse suspendidos sobre el vacio. No busques un camino de piedra ni una isla perdida; busca aquello que solo aparece cuando el cielo se oscurece y los colores empiezan a brillar. Alli encontraras el siguiente recuerdo.</p>
+      <form class="stage-form" novalidate>
+        <label for="input-isla">Palabra clave</label>
+        <input id="input-isla" type="text" autocomplete="off" required>
+        <button type="submit">Desbloquear</button>
+        <p class="error" role="alert" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="stage-planicie" class="stage" data-theme="planicie" hidden>
+    <div class="card">
+      <p class="eyebrow">Pradera</p>
+      <h2>Un brillo escondido en la sombra</h2>
+      <img class="stage-media" src="assets/Imagenes/Planicie.jpeg" alt="Cueva de cristales de la Pradera">
+      <p class="pista">Hay recuerdos que brillan incluso cuando no reciben la luz del dia. Busca un lugar escondido entre cristales, donde una gran piedra se alza como un pilar y, cerca de ella, se esconde un pequeno rincon. Alli encontraras el siguiente recuerdo.</p>
+      <form class="stage-form" novalidate>
+        <label for="input-planicie">Palabra clave</label>
+        <input id="input-planicie" type="text" autocomplete="off" required>
+        <button type="submit">Desbloquear</button>
+        <p class="error" role="alert" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="stage-bosque" class="stage" data-theme="bosque" hidden>
+    <div class="card">
+      <p class="eyebrow">Bosque</p>
+      <h2>Un rincon que no se apaga</h2>
+      <img class="stage-media" src="assets/Imagenes/Bosque.jpeg" alt="Fogata de la Abuela en el Bosque">
+      <p class="pista">Entre los arboles hay lugares que solo aparecen cuando decides apartarte del camino. Busca un rincon escondido entre las aguas, donde el fuego permanece encendido mientras todo a su alrededor guarda silencio. Alli espera el siguiente recuerdo.</p>
+      <form class="stage-form" novalidate>
+        <label for="input-bosque">Palabra clave</label>
+        <input id="input-bosque" type="text" autocomplete="off" required>
+        <button type="submit">Desbloquear</button>
+        <p class="error" role="alert" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="stage-valle" class="stage" data-theme="valle" hidden>
+    <div class="card">
+      <p class="eyebrow">Valle del Triunfo</p>
+      <h2>Donde las nubes se detienen</h2>
+      <img class="stage-media" src="assets/Imagenes/Valle.jpeg" alt="Roca frente al horizonte en el Valle">
+      <p class="pista">Entre las alturas existe un lugar donde las nubes parecen extenderse hasta el infinito. Busca una roca desde la que puedas detenerte a contemplar el horizonte, alli donde el sol parece descansar sobre el cielo. Alli te espera el siguiente recuerdo.</p>
+      <form class="stage-form" novalidate>
+        <label for="input-valle">Palabra clave</label>
+        <input id="input-valle" type="text" autocomplete="off" required>
+        <button type="submit">Desbloquear</button>
+        <p class="error" role="alert" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="stage-paramo" class="stage" data-theme="paramo" hidden>
+    <div class="card">
+      <p class="eyebrow">Paramo Dorado</p>
+      <h2>Un cielo bajo el mar</h2>
+      <img class="stage-media" src="assets/Imagenes/Paramo.jpeg" alt="Torre hundida en el Paramo Dorado">
+      <p class="pista">Hay lugares donde la luz apenas consigue atravesar el agua. Busca una torre que quedo bajo la superficie y atrevete a cruzar sus sombras hasta encontrar un rincon donde el mar parece guardar su propio cielo. Alli espera el siguiente recuerdo.</p>
+      <form class="stage-form" novalidate>
+        <label for="input-paramo">Palabra clave</label>
+        <input id="input-paramo" type="text" autocomplete="off" required>
+        <button type="submit">Desbloquear</button>
+        <p class="error" role="alert" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="stage-boveda" class="stage" data-theme="boveda" hidden>
+    <div class="card">
+      <p class="eyebrow">Boveda del Conocimiento</p>
+      <h2>Donde el vacio se ilumina</h2>
+      <div class="stage-gallery" data-images="assets/Imagenes/Boveda-1.jpeg,assets/Imagenes/Boveda-2.jpeg,assets/Imagenes/Boveda-3.jpeg">
+        <button type="button" class="gallery-nav gallery-prev" aria-label="Imagen anterior">&#10094;</button>
+        <img class="gallery-img" src="assets/Imagenes/Boveda-1.jpeg" alt="La Boveda del Conocimiento, vista 1">
+        <button type="button" class="gallery-nav gallery-next" aria-label="Imagen siguiente">&#10095;</button>
+        <div class="gallery-dots">
+          <span class="dot is-active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </div>
+      </div>
+      <p class="pista">Entre las nubes existe un lugar que parece quedar suspendido entre el cielo y el desierto. Busca una roca flotante desde la que puedas contemplar un tunel de nubes que se abre hacia aquello que ilumina el vacio. Cuando llegues alli, no tendras que buscar ningun recuerdo escondido: la respuesta estara frente a ti.</p>
+      <form class="stage-form" novalidate>
+        <label for="input-boveda">Palabra clave</label>
+        <input id="input-boveda" type="text" autocomplete="off" required>
+        <button type="submit">Desbloquear</button>
+        <p class="error" role="alert" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="stage-final" class="stage" data-theme="boveda" hidden>
+    <div class="card">
+      <p class="eyebrow">Fin del recorrido</p>
+      <h2>Todos los recuerdos reunidos</h2>
+      <p class="lead">Has llegado hasta aqui. Pero antes de continuar...</p>
+      <button type="button" id="boton-secreto" class="secret-btn">Hay algo mas escondido por aqui...</button>
+      <div id="secreto-vangogh" hidden>
+        <img class="stage-media" src="assets/Imagenes/Van%20Gogh.jpeg" alt="El cuadro de Van Gogh junto al molino">
+        <p class="pista">En el segundo cuadro de Van Gogh, entre los bordes de aquel molino, se esconde un pequeno pasadizo que puede pasar desapercibido. Atraviesalo y sigue el camino que desciende hacia las profundidades; alli encontraras algo que quiza no esperabas.</p>
+      </div>
+      <a href="https://diritoed.github.io/Sky-R/" class="link-button">Ir al regalo</a>
+    </div>
+  </section>
+
+</main>
+<script type="module" src="js/Main.js"></script>
+</body>
+</html>
